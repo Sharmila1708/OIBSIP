@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Temperature Converter</h1>
+            <p>Convert temperatures easily and accurately</p>
+        </header>
+
+        <main class="converter">
+            <h2>Convert Temperature</h2>
+
+            <label for="temperature">Enter Temperature</label>
+            <input
+                type="number"
+                id="temperature"
+                placeholder="Enter a value"
+                step="any"
+            >
+
+            <label for="unit">Select Unit</label>
+            <select id="unit">
+                <option value="Celsius">Celsius (°C)</option>
+                <option value="Fahrenheit">Fahrenheit (°F)</option>
+                <option value="Kelvin">Kelvin (K)</option>
+            </select>
+
+            <button id="convertBtn">Convert</button>
+
+            <p id="error" class="error"></p>
+
+            <section id="results" class="results" hidden>
+                <h3>Converted Results</h3>
+                <div class="result-card">
+                    <span>Celsius</span>
+                    <strong id="celsiusResult"></strong>
+                </div>
+                <div class="result-card">
+                    <span>Fahrenheit</span>
+                    <strong id="fahrenheitResult"></strong>
+                </div>
+                <div class="result-card">
+                    <span>Kelvin</span>
+                    <strong id="kelvinResult"></strong>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Temperature Converter | Task 3</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
